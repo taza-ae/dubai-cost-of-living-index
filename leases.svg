@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 620" width="1080" height="620" role="img">
+<title>Two leases, the same shopping basket</title><desc>Jan 2025 – Nov 2026  ·  January 2025 = 100  ·  Labels show the last month. Only the rent series changes. Each line measures price growth from its own starting level.</desc>
+<rect width="1080" height="620" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="44.00" y="32.00" width="10.00" height="58.00" rx="3" fill="#007568"/>
+<text x="73.00" y="54.00" fill="#10284c" font-size="32" font-weight="700" text-anchor="start">Two leases, the same shopping basket</text>
+<text x="73.00" y="88.00" fill="#435c74" font-size="20" font-weight="400" text-anchor="start">Jan 2025 – Nov 2026  ·  January 2025 = 100  ·  Labels show the last month</text>
+<path d="M105.00 463.00L990.00 463.00" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="88.00" y="469.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">100</text>
+<path d="M105.00 408.00L990.00 408.00" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="88.00" y="414.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">102</text>
+<path d="M105.00 353.00L990.00 353.00" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="88.00" y="359.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">104</text>
+<path d="M105.00 298.00L990.00 298.00" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="88.00" y="304.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">106</text>
+<path d="M105.00 243.00L990.00 243.00" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="88.00" y="249.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">108</text>
+<path d="M105.00 188.00L990.00 188.00" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="88.00" y="194.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">110</text>
+<text x="105.00" y="501.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="middle">Jan 2025</text>
+<text x="265.91" y="501.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="middle">May 2025</text>
+<text x="467.05" y="501.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="middle">Oct 2025</text>
+<text x="627.95" y="501.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="middle">Feb 2026</text>
+<text x="829.09" y="501.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="middle">Jul 2026</text>
+<text x="990.00" y="501.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="middle">Nov 2026</text>
+<rect x="61.00" y="132.00" width="28.00" height="6.00" rx="3" fill="#007568"/>
+<text x="101.00" y="142.00" fill="#007568" font-size="21" font-weight="700" text-anchor="start">New flat basket   107.89</text>
+<polyline points="105.00,463.00 145.23,446.64 185.45,446.56 225.68,435.79 265.91,435.48 306.14,425.17 346.36,407.96 386.59,403.86 426.82,387.25 467.05,365.42 507.27,366.57 547.50,343.05 587.73,345.34 627.95,343.76 668.18,314.84 708.41,281.65 748.64,272.24 788.86,262.74 829.09,263.27 869.32,259.25 909.55,261.60 949.77,237.64 990.00,246.05" fill="none" stroke="#007568" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="990.00" cy="246.05" r="6" fill="#007568" stroke="white" stroke-width="2"/>
+<rect x="559.00" y="132.00" width="28.00" height="6.00" rx="3" fill="#cb5020"/>
+<text x="599.00" y="142.00" fill="#cb5020" font-size="21" font-weight="700" text-anchor="start">Flat renewal basket   108.33</text>
+<polyline points="105.00,463.00 145.23,447.69 185.45,448.90 225.68,439.74 265.91,443.26 306.14,434.88 346.36,422.46 386.59,419.45 426.82,406.02 467.05,387.16 507.27,389.59 547.50,368.85 587.73,373.89 627.95,374.53 668.18,346.17 708.41,310.38 748.64,297.95 788.86,283.22 829.09,278.21 869.32,267.38 909.55,262.84 949.77,232.00 990.00,233.95" fill="none" stroke="#cb5020" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="990.00" cy="233.95" r="6" fill="#cb5020" stroke="white" stroke-width="2"/>
+<text x="44.00" y="548.00" fill="#435c74" font-size="18" font-weight="400" text-anchor="start">Only the rent series changes. Each line measures price growth from its own starting level.</text>
+<path d="M44.00 566.00L1036.00 566.00" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="44.00" y="599.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="start">DDSE · Consumer Price Index and Residential Rent Price Index</text>
+<text x="1036.00" y="599.00" fill="#10284c" font-size="19" font-weight="700" text-anchor="end">Taza · taza.ae</text>
+</g></svg>

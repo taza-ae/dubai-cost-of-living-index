@@ -1,0 +1,122 @@
+{
+  "name": "dubai-cost-of-living-index",
+  "title": "Taza True Cost of Living Index",
+  "description": "In Nov 2026, Taza’s Dubai basket using the new flat rent index stood at 107.89 (Jan 2025 = 100), +4.23% over a year. Using the flat renewal index instead gave +5.51% over the same year. Scenario for Dubai renters. Rent replaces the whole housing division, so separate utility bills are excluded. Market indices cannot predict an individual lease or show which rent is cheaper.",
+  "homepage": "https://github.com/taza-ae/dubai-cost-of-living-index",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Taza",
+      "role": "author",
+      "path": "https://taza.ae/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "Dubai-Open-Data-Licence",
+      "title": "Dubai Open Data Licence",
+      "path": "https://github.com/taza-ae/dubai-cost-of-living-index/blob/main/NOTICE.md"
+    }
+  ],
+  "resources": [
+    {
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string",
+            "description": "Calendar month in Dubai, YYYY-MM"
+          },
+          {
+            "name": "flat_new",
+            "type": "number",
+            "description": "Headline basket, new flat rent proxy, Jan 2025 = 100"
+          },
+          {
+            "name": "mom_pct",
+            "type": "number",
+            "description": "Headline change from previous month, percent"
+          },
+          {
+            "name": "yoy_pct",
+            "type": "number",
+            "description": "Headline change from same month one year earlier, percent"
+          },
+          {
+            "name": "flat_renew",
+            "type": "number",
+            "description": "Basket with flat renewal proxy, Jan 2025 = 100"
+          },
+          {
+            "name": "villa_new",
+            "type": "number",
+            "description": "Basket with new villa proxy, Jan 2025 = 100"
+          },
+          {
+            "name": "villa_renew",
+            "type": "number",
+            "description": "Basket with villa renewal proxy, Jan 2025 = 100"
+          },
+          {
+            "name": "rent_fixed",
+            "type": "number",
+            "description": "Basket with rent held at Jan 2025, Jan 2025 = 100"
+          },
+          {
+            "name": "fixed_cpi",
+            "type": "number",
+            "description": "Fixed weights using CPI housing in place of rent, Jan 2025 = 100"
+          },
+          {
+            "name": "official_cpi",
+            "type": "number",
+            "description": "DDSE general CPI rebased to Jan 2025 = 100"
+          },
+          {
+            "name": "nonhousing",
+            "type": "number",
+            "description": "Twelve divisions outside housing, Jan 2025 = 100"
+          },
+          {
+            "name": "rent_pp",
+            "type": "number",
+            "description": "New flat rent contribution to headline annual change, percentage points"
+          },
+          {
+            "name": "food_pp",
+            "type": "number",
+            "description": "Food and beverages contribution, annual percentage points"
+          },
+          {
+            "name": "transport_pp",
+            "type": "number",
+            "description": "Transport contribution, annual percentage points"
+          },
+          {
+            "name": "other_pp",
+            "type": "number",
+            "description": "Remaining ten divisions combined, annual percentage points"
+          }
+        ]
+      }
+    },
+    {
+      "name": "components",
+      "path": "components.csv",
+      "format": "csv"
+    },
+    {
+      "name": "history",
+      "path": "history.csv",
+      "format": "csv"
+    },
+    {
+      "name": "sensitivity",
+      "path": "sensitivity.csv",
+      "format": "csv"
+    }
+  ]
+}

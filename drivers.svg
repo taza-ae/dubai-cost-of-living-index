@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 620" width="1080" height="620" role="img">
+<title>Which prices moved the budget?</title><desc>Transport +1.85. Food and beverages +1.05. New flat rents +0.71. Other ten divisions +0.62</desc>
+<rect width="1080" height="620" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="44.00" y="32.00" width="10.00" height="58.00" rx="3" fill="#007568"/>
+<text x="73.00" y="54.00" fill="#10284c" font-size="32" font-weight="700" text-anchor="start">Which prices moved the budget?</text>
+<text x="73.00" y="88.00" fill="#435c74" font-size="20" font-weight="400" text-anchor="start">Nov 2026  ·  Contribution to the +4.23% annual change in the new flat basket, percentage points</text>
+<path d="M345.00 139.00L345.00 483.00" stroke="#435c74" stroke-width="2"/>
+<text x="44.00" y="187.00" fill="#10284c" font-size="21" font-weight="700" text-anchor="start">Transport</text>
+<rect x="345.00" y="160.00" width="575.00" height="40.00" rx="3" fill="#007568"/>
+<text x="933.00" y="188.00" fill="#007568" font-size="22" font-weight="700" text-anchor="start">+1.85</text>
+<text x="44.00" y="273.00" fill="#10284c" font-size="21" font-weight="700" text-anchor="start">Food and beverages</text>
+<rect x="345.00" y="246.00" width="325.71" height="40.00" rx="3" fill="#007568"/>
+<text x="683.71" y="274.00" fill="#007568" font-size="22" font-weight="700" text-anchor="start">+1.05</text>
+<text x="44.00" y="359.00" fill="#10284c" font-size="21" font-weight="700" text-anchor="start">New flat rents</text>
+<rect x="345.00" y="332.00" width="221.94" height="40.00" rx="3" fill="#cb5020"/>
+<text x="579.94" y="360.00" fill="#cb5020" font-size="22" font-weight="700" text-anchor="start">+0.71</text>
+<text x="44.00" y="445.00" fill="#10284c" font-size="21" font-weight="700" text-anchor="start">Other ten divisions</text>
+<rect x="345.00" y="418.00" width="192.06" height="40.00" rx="3" fill="#10284c"/>
+<text x="550.06" y="446.00" fill="#10284c" font-size="22" font-weight="700" text-anchor="start">+0.62</text>
+<text x="44.00" y="548.00" fill="#435c74" font-size="18" font-weight="400" text-anchor="start">Contributions sum to the annual change before rounding. Rent replaces the CPI housing division.</text>
+<path d="M44.00 566.00L1036.00 566.00" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="44.00" y="599.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="start">DDSE · Consumer Price Index and Residential Rent Price Index</text>
+<text x="1036.00" y="599.00" fill="#10284c" font-size="19" font-weight="700" text-anchor="end">Taza · taza.ae</text>
+</g></svg>

@@ -1,0 +1,73 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 23,
+    "fields": [
+      "month",
+      "flat_new",
+      "mom_pct",
+      "yoy_pct",
+      "flat_renew",
+      "villa_new",
+      "villa_renew",
+      "rent_fixed",
+      "fixed_cpi",
+      "official_cpi",
+      "nonhousing",
+      "rent_pp",
+      "food_pp",
+      "transport_pp",
+      "other_pp"
+    ]
+  },
+  {
+    "name": "components",
+    "path": "components.csv",
+    "rows": 299,
+    "fields": [
+      "month",
+      "slot",
+      "component",
+      "base_weight_pct",
+      "level",
+      "points",
+      "share_pct",
+      "yoy_pct",
+      "contribution_pp"
+    ]
+  },
+  {
+    "name": "history",
+    "path": "history.csv",
+    "rows": 59,
+    "fields": [
+      "month",
+      "nonhousing",
+      "other_ten",
+      "food",
+      "transport",
+      "housing",
+      "official_cpi",
+      "nonhousing_yoy_pct",
+      "other_ten_yoy_pct",
+      "food_yoy_pct",
+      "transport_yoy_pct",
+      "housing_yoy_pct",
+      "official_cpi_yoy_pct"
+    ]
+  },
+  {
+    "name": "sensitivity",
+    "path": "sensitivity.csv",
+    "rows": 322,
+    "fields": [
+      "month",
+      "scenario",
+      "lease",
+      "rent_weight_pct",
+      "level",
+      "yoy_pct"
+    ]
+  }
+]

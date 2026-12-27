@@ -1,0 +1,34 @@
+{
+  "title": "Taza True Cost of Living Index · 2026-11",
+  "description": "<p>New flat lease basket · 107.89 index points · 2026-11</p><p>January 2025 = 100 · fixed basket with new flat rents</p><p><strong>In Nov 2026, Taza’s Dubai basket using the new flat rent index stood at 107.89 (Jan 2025 = 100), +4.23% over a year. Using the flat renewal index instead gave +5.51% over the same year.</strong></p><p>Transport and food together contributed +2.90 percentage points to the annual change in the new lease basket. Dubai’s official all-items CPI changed by +5.47%.</p><p>Jan 2025 – Nov 2026. Fix the January 2025 Dubai CPI division weights, price the 40.68% housing slot with DDSE’s index of new flat leases, and track the other 12 divisions separately. Rebase each series to January 2025 = 100.</p><p>Scenario for Dubai renters. Rent replaces the whole housing division, so separate utility bills are excluded. Market indices cannot predict an individual lease or show which rent is cheaper.</p><p>23 rows, 3 supporting tables, CSV, JSON, Parquet, editable vector charts and a Python notebook. Run build.py --check to test the calculations.</p><p><a href=\"https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-cost-of-living-index\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-cost-of-living-index\">Research and sources</a></p><p>بلغ مؤشر تازا لسلة المستأجر في دبي عند استخدام مؤشر إيجارات الشقق بعقود جديدة 107.89 نقطة في 2026-11 (يناير 2025 = 100)، وبلغ التغير السنوي 4.23٪ مقابل 5.51٪ عند استخدام مؤشر التجديد.</p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source data from Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index. MIT for code, Dubai Open Data Licence for derived tables. See <a href=\"https://github.com/taza-ae/dubai-cost-of-living-index/blob/main/NOTICE.md\">reuse terms</a>.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "data journalism",
+    "Taza Research",
+    "Dubai cost of living",
+    "Dubai inflation",
+    "flat rents",
+    "DDSE",
+    "household budget",
+    "Ejari"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-cost-of-living-index",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+[
+  [
+    "start",
+    "From month",
+    [
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "2025-01"
+  ],
+  [
+    "end",
+    "To month",
+    [
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "2026-11"
+  ],
+  [
+    "lease",
+    "Rent price series",
+    [
+      [
+        "flat_new",
+        "Flat · new"
+      ],
+      [
+        "flat_renew",
+        "Flat · renewal"
+      ],
+      [
+        "villa_new",
+        "Villa · new"
+      ],
+      [
+        "villa_renew",
+        "Villa · renewal"
+      ],
+      [
+        "fixed",
+        "Unchanged rent"
+      ],
+      [
+        "quote",
+        "My rental offer"
+      ]
+    ],
+    "flat_new"
+  ],
+  [
+    "rent",
+    "Starting rent · AED/month",
+    {
+      "min": 0,
+      "max": 1000000,
+      "step": 1
+    },
+    4068
+  ],
+  [
+    "rest",
+    "Other costs excluding housing · AED/month",
+    {
+      "min": 0,
+      "max": 1000000,
+      "step": 1
+    },
+    5932
+  ],
+  [
+    "school",
+    "Education in other costs?",
+    [
+      [
+        "nonhousing",
+        "Include"
+      ],
+      [
+        "no_school",
+        "Exclude and reweight"
+      ]
+    ],
+    "nonhousing"
+  ],
+  [
+    "quote",
+    "My rental offer · AED/month",
+    {
+      "min": 0,
+      "max": 1000000,
+      "step": 1
+    },
+    4068
+  ],
+  [
+    "bills1",
+    "Separate housing bills at start · AED/month",
+    {
+      "min": 0,
+      "max": 1000000,
+      "step": 1
+    },
+    0
+  ],
+  [
+    "bills2",
+    "Separate housing bills at end · AED/month",
+    {
+      "min": 0,
+      "max": 1000000,
+      "step": 1
+    },
+    0
+  ]
+]

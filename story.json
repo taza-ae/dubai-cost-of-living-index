@@ -1,0 +1,194 @@
+{
+  "id": "dubai-cost-of-living-index",
+  "title": "Taza True Cost of Living Index",
+  "edition": "1.0.0",
+  "coverage": "Jan 2025 – Nov 2026",
+  "author": "Taza",
+  "author_url": "https://taza.ae/",
+  "source_url": "https://github.com/taza-ae/dubai-cost-of-living-index",
+  "credit": "Taza (https://taza.ae/), “Taza True Cost of Living Index” v1.0.0. Data from Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index. https://github.com/taza-ae/dubai-cost-of-living-index/releases/tag/v1.0.0",
+  "provider": "Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index",
+  "license": "Dubai Open Data Licence",
+  "terms": "https://github.com/taza-ae/dubai-cost-of-living-index/blob/main/NOTICE.md",
+  "summary": "In Nov 2026, Taza’s Dubai basket using the new flat rent index stood at 107.89 (Jan 2025 = 100), +4.23% over a year. Using the flat renewal index instead gave +5.51% over the same year.",
+  "context": "Transport and food together contributed +2.90 percentage points to the annual change in the new lease basket. Dubai’s official all-items CPI changed by +5.47%.",
+  "limitations": "Scenario for Dubai renters. Rent replaces the whole housing division, so separate utility bills are excluded. Market indices cannot predict an individual lease or show which rent is cheaper.",
+  "method": "Fix the January 2025 Dubai CPI division weights, price the 40.68% housing slot with DDSE’s index of new flat leases, and track the other 12 divisions separately. Rebase each series to January 2025 = 100.",
+  "summary_ar": "بلغ مؤشر تازا لسلة المستأجر في دبي عند استخدام مؤشر إيجارات الشقق بعقود جديدة 107.89 نقطة في 2026-11 (يناير 2025 = 100)، وبلغ التغير السنوي 4.23٪ مقابل 5.51٪ عند استخدام مؤشر التجديد.",
+  "rows": 23,
+  "csv": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/data.csv",
+  "json": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/records.json",
+  "schema": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/datapackage.json",
+  "chart": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/chart.png",
+  "svg": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/chart.svg",
+  "embed": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/embed.html",
+  "html": "<iframe title=\"Taza True Cost of Living Index\" src=\"https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
+  "inputs": "https://github.com/taza-ae/dubai-cost-of-living-index/blob/main/METHOD.md",
+  "headline": "In Nov 2026, Taza’s Dubai basket using the new flat rent index stood at 107.89 (Jan 2025 = 100), +4.23% over a year. Using the flat renewal index instead gave +5.51% over the same year.",
+  "doi": null,
+  "interactive": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/explore.html",
+  "notebook": "https://github.com/taza-ae/dubai-cost-of-living-index/blob/main/study.ipynb",
+  "supplementary_tables": [
+    {
+      "name": "components",
+      "path": "components.csv",
+      "rows": 299,
+      "fields": [
+        "month",
+        "slot",
+        "component",
+        "base_weight_pct",
+        "level",
+        "points",
+        "share_pct",
+        "yoy_pct",
+        "contribution_pp"
+      ],
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-cost-of-living-index/v1.0.0/components.csv",
+      "sha256": "40101c846184b58b95d779187778761a9fa9713568e573c85bcd5085ff2920af"
+    },
+    {
+      "name": "history",
+      "path": "history.csv",
+      "rows": 59,
+      "fields": [
+        "month",
+        "nonhousing",
+        "other_ten",
+        "food",
+        "transport",
+        "housing",
+        "official_cpi",
+        "nonhousing_yoy_pct",
+        "other_ten_yoy_pct",
+        "food_yoy_pct",
+        "transport_yoy_pct",
+        "housing_yoy_pct",
+        "official_cpi_yoy_pct"
+      ],
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-cost-of-living-index/v1.0.0/history.csv",
+      "sha256": "cdc397e5346d6a959adea2fa12c8a9db135a1d1c985451630fdec1444e74ee83"
+    },
+    {
+      "name": "sensitivity",
+      "path": "sensitivity.csv",
+      "rows": 322,
+      "fields": [
+        "month",
+        "scenario",
+        "lease",
+        "rent_weight_pct",
+        "level",
+        "yoy_pct"
+      ],
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-cost-of-living-index/v1.0.0/sensitivity.csv",
+      "sha256": "b665c8d1c81ab6f15e24bf60bdced70151a54ee388e44d446494cbcfc917380f"
+    }
+  ],
+  "huggingface": "https://huggingface.co/datasets/taza-ae/dubai-cost-of-living-index",
+  "latest_period": "2026-11",
+  "latest_value": 107.89,
+  "unit": "index points",
+  "signal": "New flat lease basket",
+  "base": "January 2025 = 100 · fixed basket with new flat rents",
+  "frequency": "monthly",
+  "trend": [
+    [
+      "2025-01",
+      100.0
+    ],
+    [
+      "2025-02",
+      100.59
+    ],
+    [
+      "2025-03",
+      100.6
+    ],
+    [
+      "2025-04",
+      100.99
+    ],
+    [
+      "2025-05",
+      101.0
+    ],
+    [
+      "2025-06",
+      101.38
+    ],
+    [
+      "2025-07",
+      102.0
+    ],
+    [
+      "2025-08",
+      102.15
+    ],
+    [
+      "2025-09",
+      102.75
+    ],
+    [
+      "2025-10",
+      103.55
+    ],
+    [
+      "2025-11",
+      103.51
+    ],
+    [
+      "2025-12",
+      104.36
+    ],
+    [
+      "2026-01",
+      104.28
+    ],
+    [
+      "2026-02",
+      104.34
+    ],
+    [
+      "2026-03",
+      105.39
+    ],
+    [
+      "2026-04",
+      106.59
+    ],
+    [
+      "2026-05",
+      106.94
+    ],
+    [
+      "2026-06",
+      107.28
+    ],
+    [
+      "2026-07",
+      107.26
+    ],
+    [
+      "2026-08",
+      107.41
+    ],
+    [
+      "2026-09",
+      107.32
+    ],
+    [
+      "2026-10",
+      108.19
+    ],
+    [
+      "2026-11",
+      107.89
+    ]
+  ],
+  "kit": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/dubai-cost-of-living-index.zip",
+  "parquet": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/data.parquet",
+  "cover": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/cover.jpg",
+  "date": "2026-12-27",
+  "latest_url": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/latest.json"
+}

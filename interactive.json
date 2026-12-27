@@ -1,0 +1,209 @@
+[
+  {
+    "month": "2025-01",
+    "nonhousing": 100.0,
+    "no_school": 100.0,
+    "flat_new": 106.12,
+    "flat_renew": 104.68,
+    "villa_new": 104.47,
+    "villa_renew": 106.18
+  },
+  {
+    "month": "2025-02",
+    "nonhousing": 100.466609,
+    "no_school": 100.540927,
+    "flat_new": 106.95,
+    "flat_renew": 105.4,
+    "villa_new": 105.18,
+    "villa_renew": 106.89
+  },
+  {
+    "month": "2025-03",
+    "nonhousing": 99.999738,
+    "no_school": 99.999696,
+    "flat_new": 107.68,
+    "flat_renew": 106.0,
+    "villa_new": 105.89,
+    "villa_renew": 107.44
+  },
+  {
+    "month": "2025-04",
+    "nonhousing": 100.213796,
+    "no_school": 100.202382,
+    "flat_new": 108.37,
+    "flat_renew": 106.53,
+    "villa_new": 106.39,
+    "villa_renew": 107.94
+  },
+  {
+    "month": "2025-05",
+    "nonhousing": 99.670712,
+    "no_school": 99.572799,
+    "flat_new": 109.24,
+    "flat_renew": 107.03,
+    "villa_new": 106.9,
+    "villa_renew": 108.49
+  },
+  {
+    "month": "2025-06",
+    "nonhousing": 99.895789,
+    "no_school": 99.833725,
+    "flat_new": 109.87,
+    "flat_renew": 107.47,
+    "villa_new": 107.31,
+    "villa_renew": 109.02
+  },
+  {
+    "month": "2025-07",
+    "nonhousing": 100.349667,
+    "no_school": 100.334808,
+    "flat_new": 110.8,
+    "flat_renew": 107.94,
+    "villa_new": 107.62,
+    "villa_renew": 109.75
+  },
+  {
+    "month": "2025-08",
+    "nonhousing": 100.232891,
+    "no_school": 100.199433,
+    "flat_new": 111.37,
+    "flat_renew": 108.4,
+    "villa_new": 108.19,
+    "villa_renew": 110.36
+  },
+  {
+    "month": "2025-09",
+    "nonhousing": 100.662992,
+    "no_school": 100.375071,
+    "flat_new": 112.28,
+    "flat_renew": 109.0,
+    "villa_new": 109.08,
+    "villa_renew": 110.96
+  },
+  {
+    "month": "2025-10",
+    "nonhousing": 101.45839,
+    "no_school": 101.297154,
+    "flat_new": 113.12,
+    "flat_renew": 109.55,
+    "villa_new": 109.87,
+    "villa_renew": 111.51
+  },
+  {
+    "month": "2025-11",
+    "nonhousing": 100.877202,
+    "no_school": 100.623398,
+    "flat_new": 113.91,
+    "flat_renew": 110.21,
+    "villa_new": 110.45,
+    "villa_renew": 112.13
+  },
+  {
+    "month": "2025-12",
+    "nonhousing": 101.814764,
+    "no_school": 101.710289,
+    "flat_new": 114.69,
+    "flat_renew": 110.72,
+    "villa_new": 111.05,
+    "villa_renew": 112.65
+  },
+  {
+    "month": "2026-01",
+    "nonhousing": 101.073467,
+    "no_school": 100.833677,
+    "flat_new": 115.62,
+    "flat_renew": 111.38,
+    "villa_new": 111.67,
+    "villa_renew": 113.29
+  },
+  {
+    "month": "2026-02",
+    "nonhousing": 100.6145,
+    "no_school": 100.301609,
+    "flat_new": 116.48,
+    "flat_renew": 112.02,
+    "villa_new": 112.13,
+    "villa_renew": 113.93
+  },
+  {
+    "month": "2026-03",
+    "nonhousing": 102.01939,
+    "no_school": 101.93026,
+    "flat_new": 117.05,
+    "flat_renew": 112.53,
+    "villa_new": 112.65,
+    "villa_renew": 114.59
+  },
+  {
+    "month": "2026-04",
+    "nonhousing": 103.892023,
+    "no_school": 104.101153,
+    "flat_new": 117.3,
+    "flat_renew": 113.02,
+    "villa_new": 112.88,
+    "villa_renew": 115.24
+  },
+  {
+    "month": "2026-05",
+    "nonhousing": 104.352672,
+    "no_school": 104.635171,
+    "flat_new": 117.48,
+    "flat_renew": 113.48,
+    "villa_new": 112.84,
+    "villa_renew": 115.87
+  },
+  {
+    "month": "2026-06",
+    "nonhousing": 104.986765,
+    "no_school": 105.370258,
+    "flat_new": 117.4,
+    "flat_renew": 113.89,
+    "villa_new": 112.82,
+    "villa_renew": 116.48
+  },
+  {
+    "month": "2026-07",
+    "nonhousing": 105.018754,
+    "no_school": 105.314842,
+    "flat_new": 117.3,
+    "flat_renew": 114.31,
+    "villa_new": 112.55,
+    "villa_renew": 117.13
+  },
+  {
+    "month": "2026-08",
+    "nonhousing": 105.394561,
+    "no_school": 105.750505,
+    "flat_new": 117.1,
+    "flat_renew": 114.75,
+    "villa_new": 112.15,
+    "villa_renew": 117.9
+  },
+  {
+    "month": "2026-09",
+    "nonhousing": 105.489661,
+    "no_school": 105.860751,
+    "flat_new": 116.73,
+    "flat_renew": 115.03,
+    "villa_new": 111.46,
+    "villa_renew": 118.46
+  },
+  {
+    "month": "2026-10",
+    "nonhousing": 107.248919,
+    "no_school": 107.900212,
+    "flat_new": 116.28,
+    "flat_renew": 115.23,
+    "villa_new": 111.01,
+    "villa_renew": 118.91
+  },
+  {
+    "month": "2026-11",
+    "nonhousing": 107.018108,
+    "no_school": 107.632639,
+    "flat_new": 115.84,
+    "flat_renew": 115.4,
+    "villa_new": 110.47,
+    "villa_renew": 119.37
+  }
+]

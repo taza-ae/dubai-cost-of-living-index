@@ -1,0 +1,150 @@
+{
+  "key": "cost",
+  "title": "Taza True Cost of Living Index",
+  "period": "Jan 2025 – Nov 2026",
+  "summary": "In Nov 2026, Taza’s Dubai basket using the new flat rent index stood at 107.89 (Jan 2025 = 100), +4.23% over a year. Using the flat renewal index instead gave +5.51% over the same year.",
+  "context": "Transport and food together contributed +2.90 percentage points to the annual change in the new lease basket. Dubai’s official all-items CPI changed by +5.47%.",
+  "limitations": "Scenario for Dubai renters. Rent replaces the whole housing division, so separate utility bills are excluded. Market indices cannot predict an individual lease or show which rent is cheaper.",
+  "method": "Fix the January 2025 Dubai CPI division weights, price the 40.68% housing slot with DDSE’s index of new flat leases, and track the other 12 divisions separately. Rebase each series to January 2025 = 100.",
+  "provider": "Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index",
+  "summary_ar": "بلغ مؤشر تازا لسلة المستأجر في دبي عند استخدام مؤشر إيجارات الشقق بعقود جديدة 107.89 نقطة في 2026-11 (يناير 2025 = 100)، وبلغ التغير السنوي 4.23٪ مقابل 5.51٪ عند استخدام مؤشر التجديد.",
+  "license": "Dubai Open Data Licence",
+  "terms": "The [Dubai Data and Statistics Establishment](https://data.dubai/) publishes the [Consumer Price Index](https://data.dubai/en/l/367110415) and [Residential Rent Price Index](https://data.dubai/en/l/250159075), both with 2024 as base. Taza selected monthly cells, rebased the series and calculated fixed-weight comparisons. The inputs and adapted tables retain the Dubai Open Data Licence available on both source pages. Credit DDSE, link to the original tables and indicate adaptations. No government endorsement is implied.",
+  "question": "How much would the same Dubai budget cost under a new lease, a renewal or unchanged rent?",
+  "category": "Living costs",
+  "hero": [
+    "Dubai living costs",
+    "A renter’s basket · Jan 2025 = 100",
+    "107.89",
+    "+4.23%",
+    "New flat lease index",
+    "Year on year",
+    "12 CPI divisions + new flat rents",
+    "Taza · DDSE · Jan 2025 to Nov 2026"
+  ],
+  "dictionary": {
+    "month": "Calendar month in Dubai, YYYY-MM",
+    "flat_new": "Headline basket, new flat rent proxy, Jan 2025 = 100",
+    "mom_pct": "Headline change from previous month, percent",
+    "yoy_pct": "Headline change from same month one year earlier, percent",
+    "flat_renew": "Basket with flat renewal proxy, Jan 2025 = 100",
+    "villa_new": "Basket with new villa proxy, Jan 2025 = 100",
+    "villa_renew": "Basket with villa renewal proxy, Jan 2025 = 100",
+    "rent_fixed": "Basket with rent held at Jan 2025, Jan 2025 = 100",
+    "fixed_cpi": "Fixed weights using CPI housing in place of rent, Jan 2025 = 100",
+    "official_cpi": "DDSE general CPI rebased to Jan 2025 = 100",
+    "nonhousing": "Twelve divisions outside housing, Jan 2025 = 100",
+    "rent_pp": "New flat rent contribution to headline annual change, percentage points",
+    "food_pp": "Food and beverages contribution, annual percentage points",
+    "transport_pp": "Transport contribution, annual percentage points",
+    "other_pp": "Remaining ten divisions combined, annual percentage points"
+  },
+  "keywords": [
+    "Dubai cost of living",
+    "Dubai inflation",
+    "flat rents",
+    "DDSE",
+    "household budget",
+    "Ejari"
+  ],
+  "latest_period": "2026-11",
+  "latest_value": 107.89,
+  "unit": "index points",
+  "base": "January 2025 = 100 · fixed basket with new flat rents",
+  "frequency": "monthly",
+  "signal": "New flat lease basket",
+  "trend": [
+    [
+      "2025-01",
+      100.0
+    ],
+    [
+      "2025-02",
+      100.59
+    ],
+    [
+      "2025-03",
+      100.6
+    ],
+    [
+      "2025-04",
+      100.99
+    ],
+    [
+      "2025-05",
+      101.0
+    ],
+    [
+      "2025-06",
+      101.38
+    ],
+    [
+      "2025-07",
+      102.0
+    ],
+    [
+      "2025-08",
+      102.15
+    ],
+    [
+      "2025-09",
+      102.75
+    ],
+    [
+      "2025-10",
+      103.55
+    ],
+    [
+      "2025-11",
+      103.51
+    ],
+    [
+      "2025-12",
+      104.36
+    ],
+    [
+      "2026-01",
+      104.28
+    ],
+    [
+      "2026-02",
+      104.34
+    ],
+    [
+      "2026-03",
+      105.39
+    ],
+    [
+      "2026-04",
+      106.59
+    ],
+    [
+      "2026-05",
+      106.94
+    ],
+    [
+      "2026-06",
+      107.28
+    ],
+    [
+      "2026-07",
+      107.26
+    ],
+    [
+      "2026-08",
+      107.41
+    ],
+    [
+      "2026-09",
+      107.32
+    ],
+    [
+      "2026-10",
+      108.19
+    ],
+    [
+      "2026-11",
+      107.89
+    ]
+  ]
+}

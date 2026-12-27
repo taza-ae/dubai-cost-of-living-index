@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this study and acknowledge the providers listed in NOTICE.md."
+type: software
+title: "Taza True Cost of Living Index"
+abstract: "In Nov 2026, Taza’s Dubai basket using the new flat rent index stood at 107.89 (Jan 2025 = 100), +4.23% over a year. Using the flat renewal index instead gave +5.51% over the same year. Scenario for Dubai renters. Rent replaces the whole housing division, so separate utility bills are excluded. Market indices cannot predict an individual lease or show which rent is cheaper. Code is MIT. Data reuse terms are described in NOTICE.md."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-cost-of-living-index"
+url: "https://github.com/taza-ae/dubai-cost-of-living-index"
+license: MIT
+keywords: ["Dubai", "data journalism", "Taza Research", "Dubai cost of living", "Dubai inflation", "flat rents", "DDSE", "household budget", "Ejari"]

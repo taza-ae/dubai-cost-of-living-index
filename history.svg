@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 620" width="1080" height="620" role="img">
+<title>Prices inside and outside the home</title><desc>Jan 2023 – Nov 2026  ·  Year-on-year change  ·  Labels show the last month. Outside housing uses fixed January 2025 weights. The housing line uses the full CPI division.</desc>
+<rect width="1080" height="620" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="44.00" y="32.00" width="10.00" height="58.00" rx="3" fill="#007568"/>
+<text x="73.00" y="54.00" fill="#10284c" font-size="32" font-weight="700" text-anchor="start">Prices inside and outside the home</text>
+<text x="73.00" y="88.00" fill="#435c74" font-size="20" font-weight="400" text-anchor="start">Jan 2023 – Nov 2026  ·  Year-on-year change  ·  Labels show the last month</text>
+<path d="M105.00 463.00L990.00 463.00" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="88.00" y="469.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">-4%</text>
+<path d="M105.00 417.17L990.00 417.17" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="88.00" y="423.17" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">-2%</text>
+<path d="M105.00 371.33L990.00 371.33" stroke="#435c74" stroke-width="1.5"/>
+<text x="88.00" y="377.33" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">0%</text>
+<path d="M105.00 325.50L990.00 325.50" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="88.00" y="331.50" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">2%</text>
+<path d="M105.00 279.67L990.00 279.67" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="88.00" y="285.67" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">4%</text>
+<path d="M105.00 233.83L990.00 233.83" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="88.00" y="239.83" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">6%</text>
+<path d="M105.00 188.00L990.00 188.00" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="88.00" y="194.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="end">8%</text>
+<text x="105.00" y="501.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="middle">Jan 2023</text>
+<text x="278.15" y="501.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="middle">Oct 2023</text>
+<text x="451.30" y="501.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="middle">Jul 2024</text>
+<text x="643.70" y="501.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="middle">May 2025</text>
+<text x="816.85" y="501.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="middle">Feb 2026</text>
+<text x="990.00" y="501.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="middle">Nov 2026</text>
+<rect x="61.00" y="132.00" width="28.00" height="6.00" rx="3" fill="#007568"/>
+<text x="101.00" y="142.00" fill="#007568" font-size="21" font-weight="700" text-anchor="start">Outside housing   6.09%</text>
+<polyline points="105.00,268.46 124.24,262.84 143.48,289.89 162.72,331.66 181.96,342.57 201.20,382.30 220.43,421.75 239.67,375.31 258.91,318.66 278.15,300.53 297.39,338.28 316.63,339.32 335.87,328.95 355.11,338.53 374.35,341.11 393.59,320.69 412.83,326.87 432.07,326.78 451.30,348.69 470.54,349.43 489.78,384.15 509.02,391.85 528.26,368.94 547.50,374.16 566.74,364.36 585.98,366.49 605.22,377.30 624.46,393.83 643.70,389.74 662.93,385.80 682.17,362.29 701.41,374.05 720.65,354.24 739.89,330.86 759.13,352.13 778.37,338.10 797.61,346.73 816.85,367.96 836.09,325.05 855.33,287.22 874.57,263.68 893.80,254.54 913.04,264.71 932.28,253.32 951.52,261.45 970.76,240.54 990.00,231.83" fill="none" stroke="#007568" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="990.00" cy="231.83" r="6" fill="#007568" stroke="white" stroke-width="2"/>
+<rect x="559.00" y="132.00" width="28.00" height="6.00" rx="3" fill="#cb5020"/>
+<text x="599.00" y="142.00" fill="#cb5020" font-size="21" font-weight="700" text-anchor="start">CPI housing and utilities   5.33%</text>
+<polyline points="105.00,269.56 124.24,259.93 143.48,250.62 162.72,246.69 181.96,239.83 201.20,235.24 220.43,231.82 239.67,233.47 258.91,231.60 278.15,232.17 297.39,232.46 316.63,232.12 335.87,229.19 355.11,228.10 374.35,226.07 393.59,223.13 412.83,220.56 432.07,218.80 451.30,216.36 470.54,212.61 489.78,210.39 509.02,207.21 528.26,206.23 547.50,205.86 566.74,202.73 585.98,202.65 605.22,207.12 624.46,210.25 643.70,214.36 662.93,219.57 682.17,225.26 701.41,232.89 720.65,237.88 739.89,244.64 759.13,250.09 778.37,254.48 797.61,202.83 816.85,202.38 836.09,201.30 855.33,202.35 874.57,204.49 893.80,207.61 913.04,211.84 932.28,217.84 951.52,228.58 970.76,239.17 990.00,249.19" fill="none" stroke="#cb5020" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="990.00" cy="249.19" r="6" fill="#cb5020" stroke="white" stroke-width="2"/>
+<text x="44.00" y="548.00" fill="#435c74" font-size="18" font-weight="400" text-anchor="start">Outside housing uses fixed January 2025 weights. The housing line uses the full CPI division.</text>
+<path d="M44.00 566.00L1036.00 566.00" stroke="#d6e1e8" stroke-width="1.5"/>
+<text x="44.00" y="599.00" fill="#435c74" font-size="17" font-weight="400" text-anchor="start">DDSE · Consumer Price Index, base 2024. Taza calculations.</text>
+<text x="1036.00" y="599.00" fill="#10284c" font-size="19" font-weight="700" text-anchor="end">Taza · taza.ae</text>
+</g></svg>
