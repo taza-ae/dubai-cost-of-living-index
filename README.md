@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-cost-of-living-index&utm_content=cover"><img src="cover.jpg" alt="In Nov 2026, Taza’s Dubai basket using the new flat rent index stood at 107.89 (Jan 2025 = 100), +4.23% over a year. Using the flat renewal index instead gave +5.51% over the same year." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-cost-of-living-index/?utm_source=github&utm_medium=referral&utm_campaign=dubai-cost-of-living-index&utm_content=cover"><img src="cover.jpg" alt="In Nov 2026, Taza’s Dubai basket using the new flat rent index stood at 107.89 (Jan 2025 = 100), +4.23% over a year. Using the flat renewal index instead gave +5.51% over the same year." width="100%"></a></p>
 
 # Taza True Cost of Living Index
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676966.svg)](https://doi.org/10.5281/zenodo.25676966) &nbsp; **Jan 2025 – Nov 2026** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676966.svg)](https://doi.org/10.5281/zenodo.25676966) &nbsp; **Jan 2025 – Nov 2026** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Read the study on Taza](https://taza.ae/research/studies/dubai-cost-of-living-index/) · [Research library](https://taza.ae/research/studies/)
 
 **[Open the calculator](https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-cost-of-living-index) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
