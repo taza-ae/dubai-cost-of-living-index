@@ -6,7 +6,7 @@
   "author": "Taza",
   "author_url": "https://taza.ae/",
   "source_url": "https://github.com/taza-ae/dubai-cost-of-living-index",
-  "credit": "Taza (https://taza.ae/), “Taza True Cost of Living Index” v1.0.0. Data from Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index. https://github.com/taza-ae/dubai-cost-of-living-index/releases/tag/v1.0.0",
+  "credit": "Taza (https://taza.ae/), “Taza True Cost of Living Index” v1.0.0. Data from Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index. https://doi.org/10.5281/zenodo.25676966",
   "provider": "Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index",
   "license": "Dubai Open Data Licence",
   "terms": "https://github.com/taza-ae/dubai-cost-of-living-index/blob/main/NOTICE.md",
@@ -25,7 +25,7 @@
   "html": "<iframe title=\"Taza True Cost of Living Index\" src=\"https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
   "inputs": "https://github.com/taza-ae/dubai-cost-of-living-index/blob/main/METHOD.md",
   "headline": "In Nov 2026, Taza’s Dubai basket using the new flat rent index stood at 107.89 (Jan 2025 = 100), +4.23% over a year. Using the flat renewal index instead gave +5.51% over the same year.",
-  "doi": null,
+  "doi": "https://doi.org/10.5281/zenodo.25676966",
   "interactive": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/explore.html",
   "notebook": "https://github.com/taza-ae/dubai-cost-of-living-index/blob/main/study.ipynb",
   "supplementary_tables": [

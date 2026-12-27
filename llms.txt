@@ -13,7 +13,7 @@ Scenario for Dubai renters. Rent replaces the whole housing division, so separat
 بلغ مؤشر تازا لسلة المستأجر في دبي عند استخدام مؤشر إيجارات الشقق بعقود جديدة 107.89 نقطة في 2026-11 (يناير 2025 = 100)، وبلغ التغير السنوي 4.23٪ مقابل 5.51٪ عند استخدام مؤشر التجديد.
 
 ## Citation
-Taza (https://taza.ae/), “Taza True Cost of Living Index” v1.0.0. Data from Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index. https://github.com/taza-ae/dubai-cost-of-living-index/releases/tag/v1.0.0
+Taza (https://taza.ae/), “Taza True Cost of Living Index” v1.0.0. Data from Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index. https://doi.org/10.5281/zenodo.25676966
 - [Full study](https://github.com/taza-ae/dubai-cost-of-living-index)
 - [Method](https://github.com/taza-ae/dubai-cost-of-living-index/blob/main/METHOD.md)
 - [Article and data rights](https://github.com/taza-ae/dubai-cost-of-living-index/blob/main/NOTICE.md)

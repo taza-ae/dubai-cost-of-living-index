@@ -105,7 +105,7 @@
   "summary": "In Nov 2026, Taza’s Dubai basket using the new flat rent index stood at 107.89 (Jan 2025 = 100), +4.23% over a year. Using the flat renewal index instead gave +5.51% over the same year.",
   "limitations": "Scenario for Dubai renters. Rent replaces the whole housing division, so separate utility bills are excluded. Market indices cannot predict an individual lease or show which rent is cheaper.",
   "source_url": "https://github.com/taza-ae/dubai-cost-of-living-index",
-  "credit": "Taza (https://taza.ae/), “Taza True Cost of Living Index” v1.0.0. Data from Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index. https://github.com/taza-ae/dubai-cost-of-living-index/releases/tag/v1.0.0",
+  "credit": "Taza (https://taza.ae/), “Taza True Cost of Living Index” v1.0.0. Data from Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index. https://doi.org/10.5281/zenodo.25676966",
   "license": "Dubai Open Data Licence",
   "terms": "https://github.com/taza-ae/dubai-cost-of-living-index/blob/main/NOTICE.md",
   "csv": "https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/data.csv",
@@ -113,5 +113,5 @@
   "provider": "Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index",
   "method": "Fix the January 2025 Dubai CPI division weights, price the 40.68% housing slot with DDSE’s index of new flat leases, and track the other 12 divisions separately. Rebase each series to January 2025 = 100.",
   "summary_ar": "بلغ مؤشر تازا لسلة المستأجر في دبي عند استخدام مؤشر إيجارات الشقق بعقود جديدة 107.89 نقطة في 2026-11 (يناير 2025 = 100)، وبلغ التغير السنوي 4.23٪ مقابل 5.51٪ عند استخدام مؤشر التجديد.",
-  "doi": null
+  "doi": "https://doi.org/10.5281/zenodo.25676966"
 }
