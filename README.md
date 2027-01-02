@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676966.svg)](https://doi.org/10.5281/zenodo.25676966) &nbsp; **Jan 2025 – Nov 2026** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Read the study on Taza](https://taza.ae/research/studies/dubai-cost-of-living-index/) · [Research library](https://taza.ae/research/studies/)
 
-**[Open the calculator](https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-cost-of-living-index) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Open the calculator](https://taza.ae/research/desk/dubai-cost-of-living-index/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-cost-of-living-index) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 ### Latest reading · 2026-11
 
@@ -148,10 +148,11 @@ Run `python3 refresh.py` in a **separate working copy** for a source check and l
 [Download the story metadata](story.json) for the key result, scope, limitations and attribution. Use the following HTML to publish a chart with a credit and a link to the interactive version.
 
 ```html
-<iframe title="Taza True Cost of Living Index" src="https://taza-ae-dubai-indices.static.hf.space/dubai-cost-of-living-index/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
+<iframe title="Taza True Cost of Living Index" src="https://taza.ae/research/desk/dubai-cost-of-living-index/embed.html" width="100%" height="720" loading="lazy" referrerpolicy="no-referrer" style="border:0"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-cost-of-living-index/">Taza Research (taza.ae)</a> · Taza True Cost of Living Index<br>Data from Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index.</p>
 ```
 
-> Taza (https://taza.ae/), “Taza True Cost of Living Index” v1.0.0. Data from Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index. https://doi.org/10.5281/zenodo.25676966
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-cost-of-living-index/), “Taza True Cost of Living Index” v1.0.0. Data from Dubai Data and Statistics Establishment (DDSE) · Dubai CPI and Residential Rent Price Index. https://doi.org/10.5281/zenodo.25676966
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
